@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Credenciales: nunca subir el .env real
+.env
+.env.*
+!.env.example
+
+# Resultados generados en cada ejecución
+test-results/
+playwright-report/
+blob-report/
+evidencia/

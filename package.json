@@ -1,0 +1,18 @@
+{
+  "name": "despensalo-e2e-playwright",
+  "version": "1.0.0",
+  "description": "Pruebas E2E automatizadas con Playwright sobre despensalo.cl: login, alta de producto y búsqueda en Chromium y Firefox.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:repeat": "playwright test --repeat-each=3",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "dotenv": "^17.4.2"
+  },
+  "license": "MIT"
+}
